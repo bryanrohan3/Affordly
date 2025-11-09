@@ -1,0 +1,33 @@
+# Node deps
+/node_modules
+
+# Production build
+/dist
+/build
+
+# Vite output and cache
+/.vite
+
+# Env files (secrets)
+.env
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor
+.vscode/
+.idea/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local system files
+*.local
+
+# Optional lock files (uncomment if you don't want to track them)
+# package-lock.json
+# yarn.lock

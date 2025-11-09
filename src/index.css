@@ -1,0 +1,47 @@
+body {
+  margin: 0;
+}
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+}
+
+/* Smooth transitions for all GeoJSON features */
+.leaflet-interactive {
+  transition: transform 280ms cubic-bezier(0.25, 0.8, 0.25, 1),
+    fill-opacity 280ms ease, stroke 220ms ease, stroke-width 220ms ease;
+  transform-origin: center;
+  /* make sure transform-box is supported for SVG scaling */
+  transform-box: fill-box;
+}
+
+/* Hovered feature scales slightly — tune scale value here */
+.leaflet-interactive.feature-hovered {
+  transform: scale(1.03);
+}
+
+/* Tooltip styling */
+.country-tooltip {
+  background: rgba(0, 0, 0, 0.85);
+  color: #fff;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* If you want the tooltip text in one line and centered */
+.country-tooltip.leaflet-tooltip {
+  text-align: center;
+}
+
+/* Optional: make the legend boxes more visible */
+.legend-box {
+  width: 18px;
+  height: 12px;
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 6px;
+  border: 1px solid #111;
+}
